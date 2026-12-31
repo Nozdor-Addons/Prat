@@ -9,7 +9,7 @@ License: MIT
 ]]
 
 local MAJOR_VERSION = "LibBabble-Class-3.0"
-local MINOR_VERSION = 91000 + tonumber(("$Revision: 50 $"):match("%d+"))
+local MINOR_VERSION = 92000 + tonumber(("$Revision: 50 $"):match("%d+"))
 
 if not LibStub then error("LibBabble-Class-3.0 requires LibStub.") end
 local lib = LibStub("LibBabble-3.0"):New(MAJOR_VERSION, MINOR_VERSION)
@@ -27,6 +27,7 @@ lib:SetBaseTranslations {
 	Rogue = true,
 	Deathknight = "Death Knight",
 	Demonhunter = "Demon Hunter",
+	Monk = "Monk",
 
 	WARLOCK = true,
 	WARRIOR = true,
@@ -39,6 +40,7 @@ lib:SetBaseTranslations {
 	ROGUE = true,
 	DEATHKNIGHT = "Death Knight",
 	DEMONHUNTER = "Demon Hunter",
+	MONK = "Monk",
 }
 
 local l = GetLocale()
@@ -57,6 +59,7 @@ elseif l == "deDE" then
 		["Rogue"] = "Schurke",
 		["Deathknight"] = "Todesritter",
 		["Demonhunter"] = "Demon Hunter",
+		["Monk"] = "Mönch",
 
 		["WARLOCK"] = "Hexenmeisterin",
 		["WARRIOR"] = "Kriegerin",
@@ -69,6 +72,7 @@ elseif l == "deDE" then
 		["ROGUE"] = "Schurkin",
 		["DEATHKNIGHT"] = "Todesritter",
 		["DEMONHUNTER"] = "Demon Hunter",
+		["MONK"] = "Mönch",
 	}
 elseif l == "frFR" then
 	lib:SetCurrentTranslations {
@@ -83,6 +87,7 @@ elseif l == "frFR" then
 		["Rogue"] = "Voleur",
 		["Deathknight"] = "Chevalier de la mort",
 		["Demonhunter"] = "Demon Hunter",
+		["Monk"] = "Moine",
 
 		["WARLOCK"] = "Démoniste",
 		["WARRIOR"] = "Guerrière",
@@ -95,6 +100,7 @@ elseif l == "frFR" then
 		["ROGUE"] = "Voleuse",
 		["DEATHKNIGHT"] = "Chevalier de la mort",
 		["DEMONHUNTER"] = "Demon Hunter",
+		["MONK"] = "Moniale",
 	}
 elseif l == "zhCN" then
 	lib:SetCurrentTranslations {
@@ -109,6 +115,7 @@ elseif l == "zhCN" then
 		["Rogue"] = "潜行者",
 		["Deathknight"] = "死亡骑士",
 		["Demonhunter"] = "Demon Hunter",
+		["Monk"] = "武僧",
 
 		["WARLOCK"] = "术士",
 		["WARRIOR"] = "战士",
@@ -121,6 +128,7 @@ elseif l == "zhCN" then
 		["ROGUE"] = "潜行者",
 		["DEATHKNIGHT"] = "死亡骑士",
 		["DEMONHUNTER"] = "Demon Hunter",
+		["MONK"] = "武僧",
 	}
 elseif l == "zhTW" then
 	lib:SetCurrentTranslations {
@@ -135,6 +143,7 @@ elseif l == "zhTW" then
 		["Rogue"] = "盜賊",
 		["Deathknight"] = "死亡騎士",
 		["Demonhunter"] = "Demon Hunter",
+		["Monk"] = "武僧",
 
 		["WARLOCK"] = "術士",
 		["WARRIOR"] = "戰士",
@@ -147,6 +156,7 @@ elseif l == "zhTW" then
 		["ROGUE"] = "盜賊",
 		["DEATHKNIGHT"] = "死亡騎士",
 		["DEMONHUNTER"] = "Demon Hunter",
+		["MONK"] = "武僧",
 	}
 elseif l == "koKR" then
 	lib:SetCurrentTranslations {
@@ -161,6 +171,7 @@ elseif l == "koKR" then
 		["Rogue"] = "도적",
 		["Deathknight"] = "죽음의 기사",
 		["Demonhunter"] = "Demon Hunter",
+		["Monk"] = "수도사",
 		
 		["WARLOCK"] = "흑마법사",
 		["WARRIOR"] = "전사",
@@ -173,6 +184,7 @@ elseif l == "koKR" then
 		["ROGUE"] = "도적",
 		["DEATHKNIGHT"] = "죽음의 기사",
 		["DEMONHUNTER"] = "Demon Hunter",
+		["MONK"] = "수도사",
 	}
 elseif l == "esES" then
 	lib:SetCurrentTranslations {
@@ -187,6 +199,7 @@ elseif l == "esES" then
 		["Rogue"] = "Pícaro",
 		["Deathknight"] = "Caballero de la muerte",
 		["Demonhunter"] = "Demon Hunter",
+		["Monk"] = "Monje",
 		
 		["WARLOCK"] = "Bruja",
 		["WARRIOR"] = "Guerrera",
@@ -199,6 +212,7 @@ elseif l == "esES" then
 		["ROGUE"] = "Pícara",
 		["Deathknight"] = "Caballero de la muerte",
 		["DEMONHUNTER"] = "Demon Hunter",
+		["MONK"] = "Monja",
 	}
 elseif l == "esMX" then
 	lib:SetCurrentTranslations {
@@ -213,6 +227,7 @@ elseif l == "esMX" then
 		["Rogue"] = "Pícaro",
 		["Deathknight"] = "Caballero de la muerte",
 		["Demonhunter"] = "Demon Hunter",
+		["Monk"] = "Monje",
 		
 		["WARLOCK"] = "Bruja",
 		["WARRIOR"] = "Guerrera",
@@ -225,6 +240,7 @@ elseif l == "esMX" then
 		["ROGUE"] = "Pícara",
 		["Deathknight"] = "Caballero de la muerte",
 		["DEMONHUNTER"] = "Demon Hunter",
+		["MONK"] = "Monja",
 	}
 elseif l == "ruRU" then
 	lib:SetCurrentTranslations {
@@ -239,6 +255,7 @@ elseif l == "ruRU" then
 		["Rogue"] = "Разбойник",
 		["Deathknight"] = "Рыцарь смерти",
 		["Demonhunter"] = "Охотник на демонов",
+		["Monk"] = "Монах",
 		
 		["WARLOCK"] = "Чернокнижница",
 		["WARRIOR"] = "Воин",
@@ -251,6 +268,7 @@ elseif l == "ruRU" then
 		["ROGUE"] = "Разбойница",
 		["DEATHKNIGHT"] = "Рыцарь смерти",
 		["DEMONHUNTER"] = "Охотник на демонов",
+		["MONK"] = "Монах",
 		
 	}
 else

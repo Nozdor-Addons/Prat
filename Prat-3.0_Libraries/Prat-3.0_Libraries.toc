@@ -3,6 +3,7 @@
 ## Author: Sylvanaar
 ## X-License: GPLv3
 ## X-Nozdor-DemonHunter: 1
+## X-Nozdor-Monk: 1
 ## DefaultState: enabled
 ## X-Curse-Packaged-Version: 3.3.26
 ## X-Curse-Project-Name: Prat 3.0
